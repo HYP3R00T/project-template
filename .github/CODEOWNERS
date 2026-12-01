@@ -17,11 +17,8 @@
 #   # Owners for docs folder
 #   docs/ @your-org/team-docs
 #
-#   # Owners for Python source files
-#   *.py @your-org/python-devs
-#
 #   # Owners for specific files
-#   /setup.py @your-org/build-team
+#   /.github/workflows/ci.yml @your-org/build-team
 #
 # Adjust and add entries below as appropriate for your project.
 
