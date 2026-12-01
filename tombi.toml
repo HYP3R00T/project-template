@@ -1,0 +1,4 @@
+[format.rules]
+indent-style = "space"
+indent-width = 2
+line-ending = "lf"
